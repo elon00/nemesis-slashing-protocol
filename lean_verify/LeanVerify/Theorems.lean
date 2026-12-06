@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms nemesis_slashing_protocol_reentrancy_blocked
+#print axioms nemesis_slashing_protocol_underpaid_rejected
+#print axioms nemesis_slashing_protocol_zero_owner_rejected
+#print axioms nemesis_slashing_protocol_mint_preserves_cap
+#print axioms nemesis_slashing_protocol_mint_conserves_supply_diff
+end LeanVerify
